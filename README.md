@@ -168,7 +168,7 @@ RDMA and RoCEv2, congestion control (ECN, PFC, DCQCN), collective communication 
 - [Keysight Fabric Emulator](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Emulates a full Clos data center topology on one appliance to validate NICs, DPUs, and switches. `HW`
 - [Keysight AresONE](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - 400GE and 800GE RoCEv2 and congestion testing with IxNetwork. `HW`
 - [Keysight Interconnect and Network Performance Tester 1600GE](https://www.keysight.com/us/en/products/interconnect-test/interconnect-and-network-performance-test.html) - Validates 800G and 1.6T optics and cables used in AI back-end fabrics. `HW`
-- [VIAVI AI Data Center Networking Test](https://www.viavisolutions.com/en-us/node/123953) - TestCenter-based RoCEv2 and high-speed Ethernet testing for AI fabrics; formerly Spirent. `HW`
+- [VIAVI AI Data Center Networking Test](https://www.viavisolutions.com/en-us/solutions/ai-data-center-networking-test) - TestCenter-based RoCEv2 and high-speed Ethernet testing for AI fabrics; formerly Spirent. `HW`
 - [Teledyne LeCroy Xena Freya and Edun](https://xenanetworks.com/) - 800GE and 1.6T Ethernet testing with RoCEv2 and congestion scenarios. `HW`
 
 ### AI Storage
@@ -195,7 +195,7 @@ Load and latency testing of LLM and model-serving endpoints: time to first token
 #### Commercial
 
 - [Keysight AI Inference Builder](https://www.keysight.com/us/en/products/ethernet-traffic-emulation/protocol-and-load-test-l4-7-emulation-software/kai-inference-builder.html) - Replays realistic prompt traffic at controlled load and correlates user-side metrics with server and GPU telemetry to find bottlenecks in inference stacks. `SW`
-- [VIAVI CyberFlood AI Inference Testing](https://www.viavisolutions.com/en-us/literature/cyberflood-ai-inference-testing-data-sheets-en.pdf) - Emulates AI inference traffic to test the capacity and security of the infrastructure in front of models; formerly Spirent. `HW` `VE`
+- [VIAVI CyberFlood AI Inference Testing](https://www.viavisolutions.com/en-us/literature/cyberflood-ai-inference-testing-data-sheet-en.pdf) - Emulates AI inference traffic to test the capacity and security of the infrastructure in front of models; formerly Spirent. `HW` `VE`
 
 ### AI Application Security
 
@@ -338,7 +338,7 @@ Sending malformed and unexpected input to protocol implementations to find crash
 - [Black Duck Defensics](https://www.blackduck.com/fuzz-testing.html) - Generational fuzzing with hundreds of protocol test suites. `SW`
 - [Keysight BreakingPoint](https://www.keysight.com/us/en/products/network-security/breakingpoint.html) - Built-in protocol fuzzing alongside application and attack traffic. `HW` `VE`
 - [Keysight IoT Security Assessment](https://www.keysight.com/us/en/products/network-security/iot-security-assessment.html) - Automated security testing of IoT and embedded devices, including protocol fuzzing. `SW`
-- [Keysight Automotive Cybersecurity Penetration Test Platform](https://www.keysight.com/us/en/products/network-security/automotive-cybersecurity.html) - Security testing of in-vehicle networks and ECUs. `HW` `SW`
+- [Keysight Automotive Cybersecurity Penetration Test Platform](https://www.keysight.com/us/en/products/security-device-testing/automotive-cybersecurity-testing.html) - Security testing of in-vehicle networks and ECUs. `HW` `SW`
 
 ### Breach and Attack Simulation
 
@@ -353,7 +353,7 @@ Safe, continuous simulation of attacker behavior on production networks to verif
 #### Commercial
 
 - [Keysight Threat Simulator](https://www.keysight.com/us/en/products/network-security/breach-defense/threat-simulator.html) - BAS platform with agents that safely run attacks across the network and map results to MITRE ATT&CK. `SaaS`
-- [Keysight Cyber Training Simulator](https://www.keysight.com/us/en/products/network-security/cyber-training-simulator.html) - Cyber range for security team training and exercises. `SW`
+- [Keysight Cyber Training Simulator](https://www.keysight.com/us/en/products/network-test/keysight-cyber-training-simulator.html) - Cyber range for security team training and exercises. `SW`
 - [AttackIQ](https://www.attackiq.com/) - BAS platform built around MITRE ATT&CK. `SaaS`
 - [Cymulate](https://cymulate.com/) - Exposure validation and BAS platform. `SaaS`
 - [Picus Security](https://www.picussecurity.com/) - Security control validation and BAS. `SaaS`
