@@ -12,13 +12,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # keysight.com and a few other vendor sites answer 403 to automated checkers, so 403 counts as a pass.
       - name: Check links with lychee
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --no-progress
             --verbose
-            --accept 200,206,429
+            --accept 200,206,403,429
             --max-retries 3
             --user-agent "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
             README.md contributing.md

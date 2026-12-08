@@ -55,8 +55,8 @@ Signal integrity, PHY and SerDes validation, optics and cable qualification, FEC
 
 - [Keysight Interconnect and Network Performance Tester 1600GE](https://www.keysight.com/us/en/products/interconnect-test/interconnect-and-network-performance-test.html) - 1.6T and 800GE tester for copper and optical interconnects, with FEC and BER analysis and link training and auto-negotiation checks. `HW`
 - [Keysight Multirate Test Systems (AresONE)](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Multi-speed 50GE to 800GE systems with PAM4 BER, RS-544 FEC statistics, and L1-L2 traffic. `HW`
-- [Keysight M8040A High-Performance BERT](https://www.keysight.com/us/en/product/M8040A/highperformance-bert-64-gbaud.html) - PAM4 and NRZ bit error ratio tester for receiver characterization of high-speed electrical and optical interfaces. `HW`
-- [Keysight N1000A DCA-X](https://www.keysight.com/us/en/product/N1000A/dcax-wideband-oscilloscope-mainframe.html) - Wide-bandwidth sampling oscilloscope used for optical and electrical transmitter compliance such as TDECQ. `HW`
+- [Keysight M8040A High-Performance BERT](https://www.keysight.com/find/m8040a) - PAM4 and NRZ bit error ratio tester for receiver characterization of high-speed electrical and optical interfaces. `HW`
+- [Keysight N1000A DCA-X](https://www.keysight.com/find/n1000a) - Wide-bandwidth sampling oscilloscope used for optical and electrical transmitter compliance such as TDECQ. `HW`
 - [Keysight Metronome Timing System](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Nanosecond-accurate timing synchronization across up to 48 test chassis for large-scale latency measurements. `HW`
 - [Anritsu MP1900A Signal Quality Analyzer-R](https://www.anritsu.com/en-us/test-measurement/products/mp1900a) - PAM4 and NRZ BERT for high-speed SerDes, optics, and PCIe/Ethernet PHY test. `HW`
 - [Teledyne LeCroy Xena Freya and Edun](https://xenanetworks.com/) - 800GE and 1.6T Ethernet testers with L1 signal integrity, PRBS, FEC analysis, and line-rate traffic. `HW`
@@ -96,7 +96,7 @@ Packet crafting, line-rate generation, throughput and latency benchmarks, switch
 - [Keysight Ultra-High Density Test Systems](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Space-efficient systems with up to 32x100GE or 16x400GE ports for open networking and cloud. `HW`
 - [Keysight Elastic Network Generator (KENG)](https://www.keysight.com/us/en/products/network-test/protocol-load-test/keysight-elastic-network-generator.html) - Commercial OTG-based traffic and protocol engine for CI/CD, extending Ixia-c with protocol emulation and hardware support. `Container` `HW`
 - [Keysight IxANVL](https://www.keysight.com/us/en/products/network-test/protocol-load-test/ixanvl.html) - Automated, standards-based conformance and interoperability tests for L2-L3 protocols. `SW`
-- [Keysight IxVerify](https://www.keysight.com/us/en/products/network-test/protocol-load-test/ixverify.html) - Pre-silicon validation of Ethernet ASICs on simulation and hardware-emulation platforms. `SW`
+- [Keysight IxVerify](https://www.keysight.com/us/en/products/ethernet-traffic-emulation/protocol-and-load-test-l2-3-emulation-software/ixverify.html) - Pre-silicon validation of Ethernet ASICs on simulation and hardware-emulation platforms. `SW`
 - [VIAVI TestCenter](https://www.viavisolutions.com/en-us/products/testcenter) - L2-L3 traffic and protocol emulation platform; formerly Spirent TestCenter, now part of VIAVI. `HW` `VE`
 - [Teledyne LeCroy Xena Valkyrie and Freya](https://xenanetworks.com/) - Ethernet traffic generation and analysis from 1GE to 800GE, with a free Python API (XOA). `HW`
 - [EXFO Ethernet and transport testers](https://www.exfo.com/en/products/lab-manufacturing-testing/) - RFC 2544 and Y.1564 service testing for Ethernet and transport networks. `HW`
@@ -129,15 +129,15 @@ Stateful TCP and UDP sessions, connections per second, application mixes, HTTP a
 
 - [Keysight IxLoad](https://www.keysight.com/us/en/products/network-test/protocol-load-test/ixload.html) - Stateful L4-L7 emulation of realistic users and servers for web, video, voice, VPN, and application delivery. `SW` `VE`
 - [Keysight CyPerf](https://www.keysight.com/us/en/products/network-test/cloud-test/cyperf.html) - Cloud-native, agent-based application and security traffic for hybrid, multi-cloud, SASE, and zero-trust networks. `SW` `VE`
-- [Keysight IxChariot](https://www.keysight.com/us/en/products/network-test/protocol-load-test/ixchariot.html) - Distributed endpoint application emulation measuring throughput, latency, jitter, and MOS for voice, video, and data. `SW`
-- [Keysight Hawkeye](https://www.keysight.com/us/en/products/network-visibility/network-monitoring/hawkeye.html) - Active network monitoring with synthetic tests between endpoints to validate performance in production. `SW`
-- [Keysight LoadCore](https://www.keysight.com/us/en/products/network-test/protocol-load-test/loadcore.html) - Cloud-native 4G and 5G core network test, emulating subscribers and network functions. `SW`
+- [Keysight IxChariot](https://www.keysight.com/us/en/products/network-test/ixchariot.html) - Distributed endpoint application emulation measuring throughput, latency, jitter, and MOS for voice, video, and data. `SW`
+- [Keysight Hawkeye](https://www.keysight.com/us/en/products/network-visibility/hawkeye.html) - Active network monitoring with synthetic tests between endpoints to validate performance in production. `SW`
+- [Keysight LoadCore](https://www.keysight.com/us/en/product/P8900S/loadcore-core-network-solutions.html) - Cloud-native 4G and 5G core network test, emulating subscribers and network functions. `SW`
 - [Keysight CloudStorm Load Modules](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - High-performance L4-L7 load modules for IxLoad and BreakingPoint in XGS chassis. `HW`
 - [VIAVI Avalanche](https://www.viavisolutions.com/en-us/products/avalanche) - Stateful L4-L7 application and capacity testing; formerly Spirent, now part of VIAVI. `HW` `VE`
 - [VIAVI CyberFlood](https://www.viavisolutions.com/en-us/products/cyberflood) - Application and security performance testing on appliances, virtual, and container form factors; formerly Spirent. `HW` `VE`
-- [Teledyne LeCroy Xena Vulcan](https://xenanetworks.com/vulcan) - Stateful L4-L7 traffic generation and analysis. `HW`
+- [Teledyne LeCroy Xena Vulcan](https://xenanetworks.com/legacy/) - Stateful L4-L7 traffic generation and analysis; now listed by Xena as a legacy product. `HW`
 - [Fortinet FortiTester](https://docs.fortinet.com/fortitester) - Network performance and security test appliance and VM. `HW` `VE`
-- [Grafana Cloud k6](https://grafana.com/products/cloud/k6/) - Managed, distributed k6 execution. `SaaS`
+- [Grafana Cloud k6](https://grafana.com/products/cloud/performance-load-testing-k6/) - Managed, distributed k6 execution. `SaaS`
 - [BlazeMeter](https://www.blazemeter.com/) - JMeter-compatible load testing at cloud scale. `SaaS`
 - [OpenText LoadRunner](https://www.opentext.com/products/professional-performance-engineering) - Enterprise performance testing with broad protocol support. `SW` `SaaS`
 - [Tricentis NeoLoad](https://www.tricentis.com/products/performance-testing-neoload) - Performance testing for web, mobile, and enterprise apps. `SW` `SaaS`
@@ -260,7 +260,7 @@ Test needs visibility. Taps, packet brokers, and capture tools let you see what 
 - [Keysight iBypass Switches](https://www.keysight.com/us/en/products/network-visibility/bypass-switches.html) - External bypass switches that keep links up when inline security tools fail or are serviced. `HW`
 - [Keysight Aggregators](https://www.keysight.com/us/en/products/network-visibility/aggregators.html) - Tap aggregation for feeding several links to fewer tools. `HW`
 - [Keysight CloudLens](https://www.keysight.com/us/en/products/network-visibility/cloud-visibility/cloudlens-software-suite.html) - Packet-level visibility for public, private, and hybrid clouds and Kubernetes. `SW`
-- [Keysight Hawkeye](https://www.keysight.com/us/en/products/network-visibility/performance-monitoring.html) - Active performance monitoring with synthetic endpoint tests. `SW`
+- [Keysight Hawkeye](https://www.keysight.com/us/en/products/network-visibility/hawkeye.html) - Active performance monitoring with synthetic endpoint tests. `SW`
 - [Keysight TimeKeeper](https://www.keysight.com/us/en/products/network-visibility/trade-monitoring.html) - Precision clock synchronization and timestamping, used in trade monitoring. `SW`
 - [Gigamon GigaVUE](https://www.gigamon.com/) - Packet brokers and a deep observability pipeline for physical, virtual, and cloud networks. `HW` `VE`
 - [Arista DANZ Monitoring Fabric](https://www.arista.com/en/products/danz-monitoring-fabric) - Switch-based monitoring fabric for packet brokering and recording. `HW` `SW`
@@ -346,13 +346,13 @@ Safe, continuous simulation of attacker behavior on production networks to verif
 
 #### Free & Open Source
 
-- [MITRE Caldera](https://github.com/mitre/caldera) - Automated adversary emulation mapped to MITRE ATT&CK. `SW`
+- [MITRE Caldera](https://github.com/apache/caldera) - Automated adversary emulation mapped to MITRE ATT&CK. `SW`
 - [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) - Library of small ATT&CK-mapped tests for detection engineering. `SW`
 - [Infection Monkey](https://github.com/guardicore/monkey) - Open source BAS tool that tests lateral movement and segmentation. `SW`
 
 #### Commercial
 
-- [Keysight Threat Simulator](https://www.keysight.com/us/en/products/network-security/breach-defense/threat-simulator.html) - BAS platform with agents that safely run attacks across the network and map results to MITRE ATT&CK. `SaaS`
+- [Keysight Threat Simulator](https://www.keysight.com/us/en/products/network-security/threat-simulator.html) - BAS platform with agents that safely run attacks across the network and map results to MITRE ATT&CK. `SaaS`
 - [Keysight Cyber Training Simulator](https://www.keysight.com/us/en/products/network-test/keysight-cyber-training-simulator.html) - Cyber range for security team training and exercises. `SW`
 - [AttackIQ](https://www.attackiq.com/) - BAS platform built around MITRE ATT&CK. `SaaS`
 - [Cymulate](https://cymulate.com/) - Exposure validation and BAS platform. `SaaS`
