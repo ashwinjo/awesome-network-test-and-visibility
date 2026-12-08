@@ -61,9 +61,9 @@ Signal integrity, PHY and SerDes validation, optics and cable qualification, FEC
 - [Anritsu MP1900A Signal Quality Analyzer-R](https://www.anritsu.com/en-us/test-measurement/products/mp1900a) - PAM4 and NRZ BERT for high-speed SerDes, optics, and PCIe/Ethernet PHY test. `HW`
 - [Teledyne LeCroy Xena Freya and Edun](https://xenanetworks.com/) - 800GE and 1.6T Ethernet testers with L1 signal integrity, PRBS, FEC analysis, and line-rate traffic. `HW`
 - [Teledyne LeCroy SierraNet](https://www.teledynelecroy.com/protocolanalyzer/) - Ethernet and Fibre Channel protocol analyzers and jammers for link-level debugging. `HW`
-- [VIAVI ONT-800](https://www.viavisolutions.com/en-us/products/ont-800-series) - Optical Network Tester for 400G, 800G, and 1.6T optics, PHY, and FEC validation. `HW`
+- [VIAVI ONT-800](https://www.viavisolutions.com/en-uk/products/ont-800) - Optical Network Tester for 400G, 800G, and 1.6T optics, PHY, and FEC validation. `HW`
 - [EXFO High-Speed Ethernet Test](https://www.exfo.com/en/products/lab-manufacturing-testing/) - Lab and manufacturing testers for transceivers, 400G/800G Ethernet, and optical transport. `HW`
-- [Calnex Paragon-neo](https://calnexsol.com/en/product-detail/1033-paragon-neo) - Timing and synchronization tester for PTP, SyncE, and time error validation. `HW`
+- [Calnex Paragon-neo](https://calnexsol.com/product/paragon-neo/) - Timing and synchronization tester for PTP, SyncE, and time error validation. `HW`
 
 ---
 
@@ -112,7 +112,6 @@ Stateful TCP and UDP sessions, connections per second, application mixes, HTTP a
 
 - [iperf3](https://github.com/esnet/iperf) - TCP, UDP, and SCTP throughput measurement between two endpoints. `SW`
 - [netperf](https://github.com/HewlettPackard/netperf) - Request/response and bulk-transfer benchmarks for TCP and UDP. `SW`
-- [nuttcp](https://www.nuttcp.net/) - TCP and UDP throughput measurement tool. `SW`
 - [TRex ASTF](https://trex-tgn.cisco.com/trex/doc/trex_astf.html) - TRex advanced stateful mode with a real TCP stack, for NAT, DPI, firewall, and load balancer testing. `SW`
 - [WARP17](https://github.com/Juniper/warp17) - DPDK-based stateful TCP and HTTP traffic generator. `SW`
 - [k6](https://github.com/grafana/k6) - Scriptable load testing for HTTP, WebSocket, and gRPC, built for CI/CD. `SW`
@@ -137,7 +136,7 @@ Stateful TCP and UDP sessions, connections per second, application mixes, HTTP a
 - [VIAVI Avalanche](https://www.viavisolutions.com/en-us/products/avalanche) - Stateful L4-L7 application and capacity testing; formerly Spirent, now part of VIAVI. `HW` `VE`
 - [VIAVI CyberFlood](https://www.viavisolutions.com/en-us/products/cyberflood) - Application and security performance testing on appliances, virtual, and container form factors; formerly Spirent. `HW` `VE`
 - [Teledyne LeCroy Xena Vulcan](https://xenanetworks.com/vulcan) - Stateful L4-L7 traffic generation and analysis. `HW`
-- [Fortinet FortiTester](https://www.fortinet.com/products/network-testing-fortitester) - Network performance and security test appliance and VM. `HW` `VE`
+- [Fortinet FortiTester](https://docs.fortinet.com/fortitester) - Network performance and security test appliance and VM. `HW` `VE`
 - [Grafana Cloud k6](https://grafana.com/products/cloud/k6/) - Managed, distributed k6 execution. `SaaS`
 - [BlazeMeter](https://www.blazemeter.com/) - JMeter-compatible load testing at cloud scale. `SaaS`
 - [OpenText LoadRunner](https://www.opentext.com/products/professional-performance-engineering) - Enterprise performance testing with broad protocol support. `SW` `SaaS`
@@ -230,7 +229,7 @@ Add latency, jitter, loss, reordering, and bandwidth limits to see how systems b
 
 - [Keysight Network Emulator 3](https://www.keysight.com/us/en/products/network-test/network-test-hardware/network-emulator-3.html) - Line-rate hardware impairment of latency, jitter, loss, and bandwidth for lab replication of real networks. `HW`
 - [Teledyne LeCroy Xena Chimera](https://xenanetworks.com/) - Ethernet network impairment emulator up to 100GE. `HW`
-- [Calnex SNE](https://calnexsol.com/en/product-detail/1037-sne) - Network emulator for WAN, cloud, and timing impairments. `HW`
+- [Calnex SNE and SNE-X](https://calnexsol.com/products/network-emulation/) - Network emulators for WAN, cloud, and timing impairments. `HW`
 - [Apposite Netropy](https://www.apposite-tech.com/) - WAN emulators for latency, loss, and bandwidth impairment. `HW` `VE`
 
 ---
@@ -322,7 +321,7 @@ NGFW, IPS, WAF, SSL/TLS inspection, SASE, and zero-trust validation with mixed l
 - [Keysight TrafficREWIND](https://www.keysight.com/us/en/products/network-security/trafficrewind.html) - Turns production traffic patterns into BreakingPoint test profiles. `SW`
 - [VIAVI CyberFlood](https://www.viavisolutions.com/en-us/products/cyberflood) - Application, attack, and malware traffic for NGFW and security performance testing; formerly Spirent. `HW` `VE`
 - [VIAVI Avalanche](https://www.viavisolutions.com/en-us/products/avalanche) - L4-L7 capacity testing of firewalls, VPNs, and proxies; formerly Spirent. `HW` `VE`
-- [Fortinet FortiTester](https://www.fortinet.com/products/network-testing-fortitester) - Security effectiveness and performance testing with CVE-based attack replay. `HW` `VE`
+- [Fortinet FortiTester](https://docs.fortinet.com/fortitester) - Security effectiveness and performance testing with CVE-based attack replay. `HW` `VE`
 
 ### Protocol Fuzzing
 
@@ -367,13 +366,13 @@ Safe, continuous simulation of attacker behavior on production networks to verif
 
 - [Open Traffic Generator (OTG)](https://otg.dev/) - Vendor-neutral, model-driven API for traffic generators, so one test can run on software or hardware generators.
 - [snappi](https://github.com/open-traffic-generator/snappi) - Python SDK for OTG.
-- [gosnappi](https://github.com/open-traffic-generator/gosnappi) - Go SDK for OTG.
+- [gosnappi](https://github.com/open-traffic-generator/snappi/tree/main/gosnappi) - Go SDK for OTG.
 - [OTG Examples](https://github.com/open-traffic-generator/otg-examples) - Ready-to-run OTG lab examples with Containerlab and CI.
 - [Containerlab](https://containerlab.dev/) - Container-based network topologies for reproducible virtual labs.
 - [ixnetwork_restpy](https://github.com/OpenIxia/ixnetwork_restpy) - Python client for the IxNetwork REST API.
 - [TRex Python API](https://github.com/cisco-system-traffic-generator/trex-core) - Python automation for TRex stateless and stateful modes.
 - [XOA Python API](https://github.com/xenanetworks/open-automation-python-api) - Python API for Teledyne LeCroy Xena testers.
-- [pyATS](https://developer.cisco.com/pyats/) - Python test framework for network devices.
+- [pyATS](https://github.com/CiscoTestAutomation/pyats) - Python test framework for network devices.
 - [pytest](https://docs.pytest.org/) - Python test framework with fixtures, assertions, and reporting.
 - [Robot Framework](https://robotframework.org/) - Keyword-driven automation for readable test suites.
 
