@@ -269,7 +269,7 @@ Test needs visibility. Taps, packet brokers, and capture tools let you see what 
 - [APCON](https://www.apcon.com/) - Network packet brokers and taps. `HW`
 - [Garland Technology](https://www.garlandtechnology.com/) - Network taps, bypass, and packet brokers. `HW`
 - [Profitap](https://www.profitap.com/) - Network taps and portable capture appliances. `HW`
-- [Cubro](https://www.cubro.com/) - Network taps and packet brokers. `HW`
+- [Cubro](https://www.cubro.com/en/) - Network taps and packet brokers. `HW`
 - [Niagara Networks](https://www.niagaranetworks.com/) - Taps, bypass switches, and packet brokers. `HW`
 
 ---
