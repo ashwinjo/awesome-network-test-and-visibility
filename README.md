@@ -60,7 +60,7 @@ Signal integrity, PHY and SerDes validation, optics and cable qualification, FEC
 - [Keysight Metronome Timing System](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Nanosecond-accurate timing synchronization across up to 48 test chassis for large-scale latency measurements. `HW`
 - [Anritsu MP1900A Signal Quality Analyzer-R](https://www.anritsu.com/en-us/test-measurement/products/mp1900a) - PAM4 and NRZ BERT for high-speed SerDes, optics, and PCIe/Ethernet PHY test. `HW`
 - [Teledyne LeCroy Xena Freya and Edun](https://xenanetworks.com/) - 800GE and 1.6T Ethernet testers with L1 signal integrity, PRBS, FEC analysis, and line-rate traffic. `HW`
-- [Teledyne LeCroy SierraNet](https://www.teledynelecroy.com/protocolanalyzer/) - Ethernet and Fibre Channel protocol analyzers and jammers for link-level debugging. `HW`
+- [Teledyne LeCroy SierraNet](https://teledynelecroy.com/protocolanalyzer/ethernet) - Ethernet and Fibre Channel protocol analyzers and jammers for link-level debugging. `HW`
 - [VIAVI ONT-800](https://www.viavisolutions.com/en-uk/products/ont-800) - Optical Network Tester for 400G, 800G, and 1.6T optics, PHY, and FEC validation. `HW`
 - [EXFO High-Speed Ethernet Test](https://www.exfo.com/en/products/lab-manufacturing-testing/) - Lab and manufacturing testers for transceivers, 400G/800G Ethernet, and optical transport. `HW`
 - [Calnex Paragon-neo](https://calnexsol.com/product/paragon-neo/) - Timing and synchronization tester for PTP, SyncE, and time error validation. `HW`
