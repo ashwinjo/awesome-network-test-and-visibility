@@ -56,7 +56,7 @@ Signal integrity, PHY and SerDes validation, optics and cable qualification, FEC
 - [Keysight Interconnect and Network Performance Tester 1600GE](https://www.keysight.com/us/en/products/interconnect-test/interconnect-and-network-performance-test.html) - 1.6T and 800GE tester for copper and optical interconnects, with FEC and BER analysis and link training and auto-negotiation checks. `HW`
 - [Keysight Multirate Test Systems (AresONE)](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Multi-speed 50GE to 800GE systems with PAM4 BER, RS-544 FEC statistics, and L1-L2 traffic. `HW`
 - [Keysight M8040A High-Performance BERT](https://www.keysight.com/find/m8040a) - PAM4 and NRZ bit error ratio tester for receiver characterization of high-speed electrical and optical interfaces. `HW`
-- [Keysight N1000A DCA-X](https://www.keysight.com/find/n1000a) - Wide-bandwidth sampling oscilloscope used for optical and electrical transmitter compliance such as TDECQ. `HW`
+- [Keysight N1000A DCA-X](https://www.keysight.com/find/n1000a) - Wide-bandwidth sampling oscilloscope used for optical and electrical transmitter compliance such as TDECQ, with 224G IEEE 802.3dj transmitter test software and DCA-M modules for 1.6T optics. `HW`
 - [Keysight Metronome Timing System](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Nanosecond-accurate timing synchronization across up to 48 test chassis for large-scale latency measurements. `HW`
 - [Anritsu MP1900A Signal Quality Analyzer-R](https://www.anritsu.com/en-us/test-measurement/products/mp1900a) - PAM4 and NRZ BERT for high-speed SerDes, optics, and PCIe/Ethernet PHY test. `HW`
 - [Teledyne LeCroy Xena Freya and Edun](https://xenanetworks.com/) - 800GE and 1.6T Ethernet testers with L1 signal integrity, PRBS, FEC analysis, and line-rate traffic. `HW`
@@ -168,7 +168,7 @@ RDMA and RoCEv2, congestion control (ECN, PFC, DCQCN), collective communication 
 - [Keysight Fabric Emulator](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Emulates a full Clos data center topology on one appliance to validate NICs, DPUs, and switches. `HW`
 - [Keysight AresONE](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - 400GE and 800GE RoCEv2 and congestion testing with IxNetwork. `HW`
 - [Keysight Interconnect and Network Performance Tester 1600GE](https://www.keysight.com/us/en/products/interconnect-test/interconnect-and-network-performance-test.html) - Validates 800G and 1.6T optics and cables used in AI back-end fabrics. `HW`
-- [VIAVI AI Data Center Networking Test](https://www.viavisolutions.com/en-us/solutions/ai-data-center-networking-test) - TestCenter-based RoCEv2 and high-speed Ethernet testing for AI fabrics; formerly Spirent. `HW`
+- [VIAVI AI Data Center Networking Test](https://www.viavisolutions.com/en-us/solutions/ai-data-center-networking-test) - TestCenter-based RoCEv2 and high-speed Ethernet testing for AI fabrics, including the TestCenter D2 1.6T appliance and Ultra Ethernet Transport emulation; formerly Spirent. `HW`
 - [Teledyne LeCroy Xena Freya and Edun](https://xenanetworks.com/) - 800GE and 1.6T Ethernet testing with RoCEv2 and congestion scenarios. `HW`
 
 ### AI Storage
@@ -188,6 +188,8 @@ Load and latency testing of LLM and model-serving endpoints: time to first token
 - [AIPerf](https://github.com/ai-dynamo/aiperf) - NVIDIA benchmarking tool for generative AI inference servers and OpenAI-compatible APIs; successor to GenAI-Perf. `SW`
 - [GuideLLM](https://github.com/vllm-project/guidellm) - Load testing and SLO evaluation for LLM deployments. `SW`
 - [vLLM benchmarks](https://github.com/vllm-project/vllm/tree/main/benchmarks) - Serving throughput and latency benchmarks included with vLLM. `SW`
+- [Inference Perf](https://github.com/kubernetes-sigs/inference-perf) - Kubernetes SIG benchmarking tool for GenAI inference servers, with realistic load patterns and model-server metrics. `SW`
+- [InferenceX](https://github.com/SemiAnalysisAI/InferenceX) - Open, vendor-neutral benchmark of LLM serving performance across accelerators and serving stacks, with public results. `SW`
 - [LLMPerf](https://github.com/ray-project/llmperf) - Load and correctness testing for LLM APIs. `SW`
 - [MLPerf Inference](https://github.com/mlcommons/inference) - Industry-standard inference benchmarks from MLCommons. `SW`
 - [k6](https://github.com/grafana/k6) and [Locust](https://locust.io/) - General-purpose load tools that work well against OpenAI-compatible HTTP APIs. `SW`
