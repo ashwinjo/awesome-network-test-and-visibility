@@ -1,3 +1,5 @@
 https://suricata.io/
 https://www.tricentis.com/
 https://www.opentext.com/
+# Returns HTTP 522 to GitHub-hosted runners since Dec 14, 2026; loads normally elsewhere.
+https://teledynelecroy.com/

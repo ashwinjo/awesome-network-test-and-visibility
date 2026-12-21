@@ -93,6 +93,8 @@ Packet crafting, line-rate generation, throughput and latency benchmarks, switch
 - [Keysight Novus Load Modules and XGS Chassis](https://www.keysight.com/us/en/products/network-test/network-test-hardware/novus-load-modules.html) - 10GE to 100GE load modules and the 12-slot XGS chassis for multi-user labs. `HW`
 - [Keysight Novus ONE PLUS](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Compact fixed appliance for L2-L7 switching, routing, and security testing. `HW`
 - [Keysight AresONE](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - High-density 400GE and 800GE test systems with protocol-accurate traffic and FEC validation. `HW`
+- [Keysight AresONE Plus 1600GE](https://www.keysight.com/us/en/products/ethernet-traffic-emulation/hardware-accelerators-for-protocol-and-load-test/aresone-1600ge.html) - Eight-port 1.6T Ethernet test system in 2U for high-density switch fabric testing and AI workload emulation. `HW`
+- [Keysight Switch and Edge Router Tester (SERT) 1600GE](https://www.keysight.com/us/en/product/941-0142/sert-1600ge-2-port-rhs.html) - 1.6T test platform for data center switch fabrics and edge routers. `HW`
 - [Keysight Ultra-High Density Test Systems](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Space-efficient systems with up to 32x100GE or 16x400GE ports for open networking and cloud. `HW`
 - [Keysight Elastic Network Generator (KENG)](https://www.keysight.com/us/en/products/network-test/protocol-load-test/keysight-elastic-network-generator.html) - Commercial OTG-based traffic and protocol engine for CI/CD, extending Ixia-c with protocol emulation and hardware support. `Container` `HW`
 - [Keysight IxANVL](https://www.keysight.com/us/en/products/network-test/protocol-load-test/ixanvl.html) - Automated, standards-based conformance and interoperability tests for L2-L3 protocols. `SW`
@@ -166,7 +168,7 @@ RDMA and RoCEv2, congestion control (ECN, PFC, DCQCN), collective communication 
 
 - [Keysight AI Data Center Builder](https://www.keysight.com/us/en/products/network-test/protocol-load-test/kai-data-center-builder.html) - Emulates AI training workloads and collective operations on real network hardware to benchmark fabrics without a full GPU cluster. `SW` `HW`
 - [Keysight Fabric Emulator](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - Emulates a full Clos data center topology on one appliance to validate NICs, DPUs, and switches. `HW`
-- [Keysight AresONE](https://www.keysight.com/us/en/products/network-test/network-test-hardware.html) - 400GE and 800GE RoCEv2 and congestion testing with IxNetwork. `HW`
+- [Keysight AresONE and AresONE Plus 1600GE](https://www.keysight.com/us/en/products/ethernet-traffic-emulation/hardware-accelerators-for-protocol-and-load-test/aresone-1600ge.html) - 400GE to 1.6T RoCEv2, congestion, and AI workload emulation testing with IxNetwork. `HW`
 - [Keysight Interconnect and Network Performance Tester 1600GE](https://www.keysight.com/us/en/products/interconnect-test/interconnect-and-network-performance-test.html) - Validates 800G and 1.6T optics and cables used in AI back-end fabrics. `HW`
 - [VIAVI AI Data Center Networking Test](https://www.viavisolutions.com/en-us/solutions/ai-data-center-networking-test) - TestCenter-based RoCEv2 and high-speed Ethernet testing for AI fabrics, including the TestCenter D2 1.6T appliance and Ultra Ethernet Transport emulation; formerly Spirent. `HW`
 - [Teledyne LeCroy Xena Freya and Edun](https://xenanetworks.com/) - 800GE and 1.6T Ethernet testing with RoCEv2 and congestion scenarios. `HW`
@@ -323,6 +325,7 @@ NGFW, IPS, WAF, SSL/TLS inspection, SASE, and zero-trust validation with mixed l
 - [Keysight TrafficREWIND](https://www.keysight.com/us/en/products/network-security/trafficrewind.html) - Turns production traffic patterns into BreakingPoint test profiles. `SW`
 - [VIAVI CyberFlood](https://www.viavisolutions.com/en-us/products/cyberflood) - Application, attack, and malware traffic for NGFW and security performance testing; formerly Spirent. `HW` `VE`
 - [VIAVI Avalanche](https://www.viavisolutions.com/en-us/products/avalanche) - L4-L7 capacity testing of firewalls, VPNs, and proxies; formerly Spirent. `HW` `VE`
+- [VIAVI TeraVM](https://www.viavisolutions.com/en-uk/literature/teravm-specifications-data-sheets-en.pdf) - Virtualized application and security test, including VPN client emulation and SASE and ZTNA performance testing. `VE`
 - [Fortinet FortiTester](https://docs.fortinet.com/fortitester) - Security effectiveness and performance testing with CVE-based attack replay. `HW` `VE`
 
 ### Protocol Fuzzing
