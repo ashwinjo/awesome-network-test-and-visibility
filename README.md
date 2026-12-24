@@ -250,6 +250,7 @@ Test needs visibility. Taps, packet brokers, and capture tools let you see what 
 - [ntopng](https://github.com/ntop/ntopng) - Web-based traffic and flow analysis; open source core with commercial editions. `SW`
 - [pmacct](https://github.com/pmacct/pmacct) - Collects and exports NetFlow, IPFIX, sFlow, and BGP and BMP data. `SW`
 - [GoFlow2](https://github.com/netsampler/goflow2) - High-performance NetFlow, IPFIX, and sFlow collector. `SW`
+- [probectl](https://github.com/ctlplne/probectl) - Collects NetFlow, IPFIX and sFlow records and relates them to routing changes in a self-hosted UI (BUSL-1.1 core, paid editions). `SW`
 
 ### Commercial
 
