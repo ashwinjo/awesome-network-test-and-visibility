@@ -208,6 +208,7 @@ Prompt injection, jailbreaks, data leakage, and validation of AI guardrails and 
 - [garak](https://github.com/NVIDIA/garak) - NVIDIA LLM vulnerability scanner that probes for jailbreaks, prompt injection, leakage, and more. `SW`
 - [PyRIT](https://github.com/Azure/PyRIT) - Microsoft framework for automated red teaming of generative AI systems. `Lib`
 - [promptfoo](https://github.com/promptfoo/promptfoo) - LLM evaluation and red-teaming CLI with CI/CD integration. `SW`
+- [Augustus](https://github.com/praetorian-inc/augustus) - Praetorian's LLM vulnerability scanner, a single Go binary that runs 210+ prompt injection, jailbreak, and data extraction probes across many model providers. `SW`
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) - Reference list of the most critical LLM application risks, useful for building test plans.
 
 #### Commercial
